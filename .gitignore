@@ -22,6 +22,7 @@ src/**/*.js
 src/**/*.jsx
 src/**/*.js.map
 *.d.ts
+!src/vite-env.d.ts
 *.d.ts.map
 *.tsbuildinfo
 tsconfig.tsbuildinfo
