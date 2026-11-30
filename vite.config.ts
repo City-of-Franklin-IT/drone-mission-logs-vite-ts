@@ -41,7 +41,6 @@ export default defineConfig({
     }
   },
   server: {
-    host: true,
     allowedHosts: ['cofasv38.franklin-gov.com', 'istest.franklintn.gov', 'dev.franklintn.gov']
   }
 })
