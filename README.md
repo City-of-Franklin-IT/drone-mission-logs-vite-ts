@@ -175,14 +175,6 @@ TypeScript strict mode is enabled. Type checking runs automatically during the b
 npm run build
 ```
 
-### Deploy to Server
-
-```bash
-npm run deploy
-```
-
-This command uses SCP to deploy the `dist/` directory to the configured remote server. Requires SSH access to `andrew@cofasv32`.
-
 ### Docker
 
 The `Dockerfile` builds the app and serves it with nginx on port **8003** under `/drone-missions`.

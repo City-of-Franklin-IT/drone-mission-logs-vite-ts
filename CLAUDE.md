@@ -21,11 +21,6 @@ npm run test         # Run tests with Vitest
 npm run lint         # Run ESLint
 ```
 
-### Deployment
-```bash
-npm run deploy       # Deploy to remote server (requires SSH access)
-```
-
 ## Architecture Overview
 
 This is a React + TypeScript drone mission logging application built with Vite. It uses Azure MSAL for authentication and communicates with a backend REST API.
