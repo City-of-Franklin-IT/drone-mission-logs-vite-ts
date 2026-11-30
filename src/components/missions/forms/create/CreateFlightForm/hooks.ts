@@ -17,7 +17,7 @@ export const useHandleFlightInputs = (index: number) => {
 
   const removeBtnProps = {
     onClick: onRemoveBtnClick,
-    visible: !!values.takeOffDateTime || !!values.landingDateTime
+    visible: !!values?.takeOffDateTime || !!values?.landingDateTime
   }
 
   return { visible, removeBtnProps }

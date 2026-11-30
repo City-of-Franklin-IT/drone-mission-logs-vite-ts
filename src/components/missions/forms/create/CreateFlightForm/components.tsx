@@ -33,7 +33,7 @@ const TakeOffInput = ({ index }: { index: number }) => {
         validate: (value) => {
           if(!landingDateTime) return true
           
-          const takeoffTime = new Date(value)
+          const takeoffTime = new Date(value as string)
           const landingTime = new Date(landingDateTime)
           
           if(takeoffTime >= landingTime) {
@@ -80,7 +80,7 @@ const LandingInput = ({ index }: { index: number }) => {
         validate: (value) => {
           if(!takeOffDateTime) return true
           
-          const landingTime = new Date(value)
+          const landingTime = new Date(value as string)
           const takeoffTime = new Date(takeOffDateTime)
           
           if(landingTime <= takeoffTime) {
