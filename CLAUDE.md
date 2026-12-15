@@ -129,3 +129,7 @@ Use the guides in /opt/claude-standards/ for coding conventions:
 - `REACT_CONVENTIONS.md` - React component patterns
 - `IMPORT_ORGANIZATION.md` - Import ordering
 - `README_TEMPLATE.md` - README file structure
+
+## Rebrand
+
+Primary color is `#00467f` (the City seal blue). The Footer shows the white City IT logo (`src/assets/icons/cof/cof-it-horizontal-white.png`) with the current year; favicons in `public/favicons/` are generated from `cof-seal.png`. The Header keeps the Police Department logo (`fpd.png`) on purpose. `font-myriad` (Footer copyright only) falls back to Source Sans 3 until the licensed Myriad files are added to `src/assets/fonts/`.
